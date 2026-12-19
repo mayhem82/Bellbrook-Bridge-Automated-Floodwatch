@@ -1189,6 +1189,78 @@
   },
   {
     "station_id": "059122",
+    "height": 1.79,
+    "datetime": "2026-12-20T01:42:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 1.77,
+    "datetime": "2026-12-20T02:22:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 1.76,
+    "datetime": "2026-12-20T02:47:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 1.75,
+    "datetime": "2026-12-20T03:02:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 1.74,
+    "datetime": "2026-12-20T03:32:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 1.73,
+    "datetime": "2026-12-20T03:47:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 1.72,
+    "datetime": "2026-12-20T04:12:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 1.71,
+    "datetime": "2026-12-20T04:27:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 1.71,
+    "datetime": "2026-12-20T04:42:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 1.7,
+    "datetime": "2026-12-20T04:52:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 1.69,
+    "datetime": "2026-12-20T05:12:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 1.69,
+    "datetime": "2026-12-20T05:00:00+00:00",
+    "source": "OpenDataSoft mirror"
+  },
+  {
+    "station_id": "059122",
     "height": 1.82,
     "datetime": "2026-12-20T11:00:00+00:00",
     "source": "OpenDataSoft mirror"
