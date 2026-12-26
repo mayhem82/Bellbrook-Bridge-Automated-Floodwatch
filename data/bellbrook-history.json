@@ -3007,9 +3007,93 @@
   },
   {
     "station_id": "059122",
+    "height": 0.78,
+    "datetime": "2026-12-26T12:12:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.77,
+    "datetime": "2026-12-26T13:27:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.77,
+    "datetime": "2026-12-26T13:42:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.79,
+    "datetime": "2026-12-26T04:00:00+00:00",
+    "source": "OpenDataSoft mirror"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.78,
+    "datetime": "2026-12-26T14:22:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.77,
+    "datetime": "2026-12-26T14:27:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.78,
+    "datetime": "2026-12-26T14:47:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.77,
+    "datetime": "2026-12-26T15:12:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.78,
+    "datetime": "2026-12-26T15:32:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
     "height": 0.82,
     "datetime": "2026-12-26T06:00:00+00:00",
     "source": "OpenDataSoft mirror"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.79,
+    "datetime": "2026-12-26T16:07:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.79,
+    "datetime": "2026-12-26T16:10:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.79,
+    "datetime": "2026-12-26T16:12:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.79,
+    "datetime": "2026-12-26T16:42:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.78,
+    "datetime": "2026-12-26T16:57:00+10:00",
+    "source": "BOM official table"
   },
   {
     "station_id": "059122",
