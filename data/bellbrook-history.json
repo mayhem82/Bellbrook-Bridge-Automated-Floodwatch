@@ -3428,7 +3428,43 @@
   {
     "station_id": "059122",
     "height": 0.71,
+    "datetime": "2026-12-28T02:32:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.7,
+    "datetime": "2026-12-28T03:02:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.72,
+    "datetime": "2026-12-28T03:07:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.7,
+    "datetime": "2026-12-28T03:12:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.7,
+    "datetime": "2026-12-28T04:42:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.71,
     "datetime": "2026-12-28T01:00:00+00:00",
+    "source": "OpenDataSoft mirror"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.7,
+    "datetime": "2026-12-28T04:00:00+00:00",
     "source": "OpenDataSoft mirror"
   }
 ]
