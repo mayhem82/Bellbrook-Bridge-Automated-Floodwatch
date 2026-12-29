@@ -3998,7 +3998,97 @@
   {
     "station_id": "059122",
     "height": 0.62,
+    "datetime": "2026-12-30T03:57:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.61,
+    "datetime": "2026-12-30T04:22:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.61,
+    "datetime": "2026-12-30T04:42:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.62,
+    "datetime": "2026-12-30T05:02:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.61,
+    "datetime": "2026-12-30T05:47:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.62,
+    "datetime": "2026-12-30T06:02:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.61,
+    "datetime": "2026-12-30T06:12:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.62,
+    "datetime": "2026-12-30T06:17:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.61,
+    "datetime": "2026-12-30T06:32:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.61,
+    "datetime": "2026-12-30T06:34:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.62,
+    "datetime": "2026-12-30T06:42:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.61,
+    "datetime": "2026-12-30T07:02:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.61,
+    "datetime": "2026-12-30T07:04:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.61,
+    "datetime": "2026-12-30T07:42:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.62,
     "datetime": "2026-12-30T01:00:00+00:00",
+    "source": "OpenDataSoft mirror"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.61,
+    "datetime": "2026-12-30T07:00:00+00:00",
     "source": "OpenDataSoft mirror"
   }
 ]
