@@ -1,120 +1,6 @@
 [
   {
     "station_id": "059122",
-    "height": 1.72,
-    "datetime": "2026-12-19T08:22:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.71,
-    "datetime": "2026-12-19T08:47:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.7,
-    "datetime": "2026-12-19T08:57:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.69,
-    "datetime": "2026-12-19T09:07:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.7,
-    "datetime": "2026-12-19T09:37:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.7,
-    "datetime": "2026-12-19T09:39:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.7,
-    "datetime": "2026-12-19T09:41:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.71,
-    "datetime": "2026-12-19T10:27:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.7,
-    "datetime": "2026-12-19T10:42:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.7,
-    "datetime": "2026-12-19T10:43:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 0.64,
-    "datetime": "2026-12-19T01:00:00+00:00",
-    "source": "OpenDataSoft mirror"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.71,
-    "datetime": "2026-12-19T11:07:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.7,
-    "datetime": "2026-12-19T11:22:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.71,
-    "datetime": "2026-12-19T11:32:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.73,
-    "datetime": "2026-12-19T11:57:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.74,
-    "datetime": "2026-12-19T12:07:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.75,
-    "datetime": "2026-12-19T12:17:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.76,
-    "datetime": "2026-12-19T12:32:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
-    "height": 1.77,
-    "datetime": "2026-12-19T12:42:00+10:00",
-    "source": "BOM official table"
-  },
-  {
-    "station_id": "059122",
     "height": 1.78,
     "datetime": "2026-12-19T12:52:00+10:00",
     "source": "BOM official table"
@@ -3979,14 +3865,56 @@
   },
   {
     "station_id": "059122",
+    "height": 0.75,
+    "datetime": "2027-01-02T09:02:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.74,
+    "datetime": "2027-01-02T10:42:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
     "height": 0.79,
     "datetime": "2027-01-02T01:00:00+00:00",
     "source": "OpenDataSoft mirror"
   },
   {
     "station_id": "059122",
+    "height": 0.73,
+    "datetime": "2027-01-02T11:17:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.72,
+    "datetime": "2027-01-02T12:22:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.72,
+    "datetime": "2027-01-02T12:25:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.72,
+    "datetime": "2027-01-02T12:26:00+10:00",
+    "source": "BOM official table"
+  },
+  {
+    "station_id": "059122",
     "height": 0.76,
     "datetime": "2027-01-02T07:00:00+00:00",
+    "source": "OpenDataSoft mirror"
+  },
+  {
+    "station_id": "059122",
+    "height": 0.72,
+    "datetime": "2027-01-02T12:00:00+00:00",
     "source": "OpenDataSoft mirror"
   }
 ]
